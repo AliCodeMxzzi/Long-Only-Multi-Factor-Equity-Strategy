@@ -1,0 +1,14 @@
+# Licensed data (WRDS: CRSP, Compustat) and course files
+/Data/raw/
+/Data/processed/
+
+# Holdings, order lists and workbooks that contain them
+holdings_preview.csv
+backups_preview.csv
+results.xlsx
+
+# Local files
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+~$*

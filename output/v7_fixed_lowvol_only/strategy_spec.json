@@ -1,0 +1,12 @@
+{
+  "families": {
+    "LowVol": [
+      "vol36"
+    ]
+  },
+  "weights": {
+    "LowVol": 1.0
+  },
+  "mode": "manual",
+  "decision": "signals named in the settings cell (rule skipped)"
+}

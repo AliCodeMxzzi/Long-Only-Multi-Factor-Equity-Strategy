@@ -1,0 +1,18 @@
+{
+  "families": {
+    "Value": [
+      "bm_cur_n",
+      "cfp_n"
+    ],
+    "Profitability": [
+      "gp_n",
+      "op_n"
+    ]
+  },
+  "weights": {
+    "Value": 0.5,
+    "Profitability": 0.5
+  },
+  "mode": "manual",
+  "decision": "signals named in the settings cell (rule skipped)"
+}

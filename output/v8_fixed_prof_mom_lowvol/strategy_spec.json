@@ -1,0 +1,21 @@
+{
+  "families": {
+    "Profitability": [
+      "gp_n",
+      "op_n"
+    ],
+    "Momentum": [
+      "mom12_2"
+    ],
+    "LowVol": [
+      "vol36"
+    ]
+  },
+  "weights": {
+    "Profitability": 0.333333,
+    "Momentum": 0.333333,
+    "LowVol": 0.333333
+  },
+  "mode": "manual",
+  "decision": "signals named in the settings cell (rule skipped)"
+}

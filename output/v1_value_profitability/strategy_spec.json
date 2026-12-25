@@ -1,0 +1,12 @@
+{
+  "families": {
+    "Value": [
+      "netpay"
+    ]
+  },
+  "weights": {
+    "Value": 1.0
+  },
+  "mode": "auto",
+  "decision": "only one family kept signals: Value"
+}

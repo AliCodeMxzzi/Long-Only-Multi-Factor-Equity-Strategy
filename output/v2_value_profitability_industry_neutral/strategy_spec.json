@@ -1,0 +1,19 @@
+{
+  "families": {
+    "Profitability": [
+      "op_n",
+      "gp_n",
+      "roe_n",
+      "roa_vol5_n"
+    ],
+    "Value": [
+      "netpay_n"
+    ]
+  },
+  "weights": {
+    "Profitability": 0.5,
+    "Value": 0.5
+  },
+  "mode": "auto",
+  "decision": "no family alone beats the combination clearly: combined score"
+}

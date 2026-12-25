@@ -1,0 +1,26 @@
+{
+  "families": {
+    "Value": [
+      "bm_cur_n",
+      "sp_cur_n"
+    ],
+    "Growth": [
+      "sgrowth_n"
+    ],
+    "Profitability": [
+      "gp_n",
+      "roa_n"
+    ],
+    "Momentum": [
+      "mom12_2_n"
+    ]
+  },
+  "weights": {
+    "Value": 0.25,
+    "Growth": 0.25,
+    "Profitability": 0.25,
+    "Momentum": 0.25
+  },
+  "mode": "manual",
+  "decision": "signals named in the settings cell (rule skipped)"
+}
