@@ -76,7 +76,7 @@ v13 was chosen over v10 because it also respects a 25% limit on GICS sectors.
 | `report_outline_v13.docx` | Outline of the written report |
 | `decisions.md` | Log of every design decision, in date order |
 
-Two notes on the slides: the 2026 paper return on slide 19 (+20.5%) came from an earlier stock list, and the corrected figure is +18.8%. The slides also give the no-hindsight Sharpe ratio as 0.72, while the final check gives 0.71.
+**The slides use slightly different rules.** They wait 4 months after a company's fiscal year ends before using its accounts. The notebooks, and the results in this README, wait 6 months. Some figures therefore differ: for example, the January to November 2026 paper return is +20.5% in the slides and +18.8% with the 6-month wait. The notebooks here do not reproduce the 4-month figures.
 
 ## Data
 
